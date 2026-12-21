@@ -20,7 +20,7 @@
 
 ## BAPC 与 INLA
 
-已装好课程常规依赖和 BAPC 时，仅做预测才需要另外安装 INLA。下载上表的 INLA ZIP，在 R 中运行下面两行，选择刚下载的文件。
+GBD 课程必须安装 BAPC 和 INLA。新版课程初始配置脚本会自动检查并补装两者。手动补装 INLA 时，下载上表的 INLA ZIP，在 R 中运行下面两行，选择刚下载的文件。
 
 ```r
 install.packages(file.choose(), repos = NULL, type = "win.binary")
